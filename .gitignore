@@ -1,0 +1,58 @@
+git# ── Python ──────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Environment / secrets ────────────────
+.env
+*.env.local
+
+# ── Model weights (large binary files) ───
+cv_service/weights/*.pth
+cv_service/weights/*.pt
+*.pth
+*.pt
+*.onnx
+
+# ── Training data ────────────────────────
+training/data/videos/
+training/data/clips/
+data/
+
+# ── IDE ──────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── OS ───────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Docker volumes ───────────────────────
+postgres_data/
+
+# ── Logs ─────────────────────────────────
+*.log
+logs/
+
+# ── Jupyter ──────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Test / coverage ──────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
