@@ -1,0 +1,18 @@
+# Force LF line endings for all text files
+* text=auto eol=lf
+
+# Explicitly set Python, YAML, Dockerfile to LF
+*.py    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.txt   text eol=lf
+*.md    text eol=lf
+*.sh    text eol=lf
+Dockerfile text eol=lf
+
+# Treat these as binary (no conversion)
+*.png   binary
+*.jpg   binary
+*.gif   binary
+*.pth   binary
+*.pt    binary
