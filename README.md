@@ -380,6 +380,5 @@ Per-machine **FrameBuffers** maintain a sliding window of the last 16 ROI crops.
 
 See `demo/` folder for:
 - `demo.gif` — screen recording of the dashboard updating in real-time
-- `demo.mp4` — full-length demo video
-
+![Construction Equipment Tracker Demo](demo\construction_tracker.gif.gif)
 ---
